@@ -1,0 +1,3 @@
+a pon 500
+c tibol 200
+b gold 100
